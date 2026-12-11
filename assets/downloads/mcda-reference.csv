@@ -1,0 +1,7 @@
+﻿scenario,records_available,alternative,D,U,F,wD,wU,wF,weighted_score
+reference,all,A_batch_variation,4,3,1,0.6,0.2,0.2,3.20
+reference,all,B_handover_timing,3,3,4,0.6,0.2,0.2,3.20
+reference,all,C_existing_use,2,2,3,0.6,0.2,0.2,2.20
+feasibility_priority,all,A_batch_variation,4,3,1,0.2,0.2,0.6,2.00
+feasibility_priority,all,B_handover_timing,3,3,4,0.2,0.2,0.6,3.60
+feasibility_priority,all,C_existing_use,2,2,3,0.2,0.2,0.6,2.60
